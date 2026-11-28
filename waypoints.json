@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-11-28T13:49:43.112Z",
+  "exportedAt": "2026-11-28T13:51:21.256Z",
   "waypoints": [
     {
       "id": "1785529759516-o1khlp",
@@ -6960,44 +6960,6 @@
       "updatedAt": 1791741878218
     },
     {
-      "id": "1792012725621-ek32gf",
-      "lat": 45.4426426,
-      "lng": -75.6440628,
-      "name": "All Out Burger",
-      "notes": "585 Montréal Road\n\nAll-Out Burger absolutely deserves a full five stars. The food is incredible — the burgers are juicy, perfectly seasoned, and cooked exactly right. You can tell they use high-quality ingredients, and every bite has that fresh, made-to-order taste. The fries are crisp, the portions are generous, and the menu has great options for every craving.\n\nThe service is just as impressive. The staff are friendly, attentive, and quick, even during busy times. The place is clean, welcoming, and has a great local vibe that makes you want to come back.",
-      "url": "https://alloutburger.com/",
-      "code": "wildatoll.bokifi.sinega",
-      "isCurrentLocation": false,
-      "markerStyle": "emoji",
-      "markerColor": "#ef4444",
-      "markerEmoji": "🍽️",
-      "photos": [],
-      "folderId": "1787071867250-ito2ux",
-      "review": {
-        "name": "All Out Burger",
-        "rating": 4.8,
-        "ambianceRating": null,
-        "cleanlinessRating": null,
-        "locationTag": "585 Montréal Road, Ottawa, Ontario, CA",
-        "priceLevel": 1,
-        "hours": "",
-        "phone": "",
-        "email": "",
-        "tags": []
-      },
-      "createdAt": 1792012680000,
-      "updatedAt": 1793098403069,
-      "weather": {
-        "tempC": 11.07,
-        "icon": "04d",
-        "description": "overcast clouds",
-        "sunrise": 1791976632000,
-        "sunset": 1792016377000,
-        "tzOffsetSec": -14400
-      },
-      "elevation": 82
-    },
-    {
       "id": "1791898341114-wvakjw",
       "lat": 45.4587025,
       "lng": -75.4880887,
@@ -7064,6 +7026,44 @@
         "tzOffsetSec": -14400
       },
       "elevation": 94
+    },
+    {
+      "id": "1792012725621-ek32gf",
+      "lat": 45.4426426,
+      "lng": -75.6440628,
+      "name": "All Out Burger",
+      "notes": "585 Montréal Road\n\nAll-Out Burger absolutely deserves a full five stars. The food is incredible — the burgers are juicy, perfectly seasoned, and cooked exactly right. You can tell they use high-quality ingredients, and every bite has that fresh, made-to-order taste. The fries are crisp, the portions are generous, and the menu has great options for every craving.\n\nThe service is just as impressive. The staff are friendly, attentive, and quick, even during busy times. The place is clean, welcoming, and has a great local vibe that makes you want to come back.",
+      "url": "https://alloutburger.com/",
+      "code": "wildatoll.bokifi.sinega",
+      "isCurrentLocation": false,
+      "markerStyle": "emoji",
+      "markerColor": "#ef4444",
+      "markerEmoji": "🍽️",
+      "photos": [],
+      "folderId": "1787071867250-ito2ux",
+      "review": {
+        "name": "All Out Burger",
+        "rating": 4.8,
+        "ambianceRating": null,
+        "cleanlinessRating": null,
+        "locationTag": "585 Montréal Road, Ottawa, Ontario, CA",
+        "priceLevel": 1,
+        "hours": "",
+        "phone": "",
+        "email": "",
+        "tags": []
+      },
+      "createdAt": 1792012680000,
+      "updatedAt": 1793098403069,
+      "weather": {
+        "tempC": 11.07,
+        "icon": "04d",
+        "description": "overcast clouds",
+        "sunrise": 1791976632000,
+        "sunset": 1792016377000,
+        "tzOffsetSec": -14400
+      },
+      "elevation": 82
     },
     {
       "id": "1792404723141-1q4wva",
@@ -7573,11 +7573,11 @@
       "markerColor": "#ef4444",
       "markerEmoji": "🍽️",
       "photos": [],
-      "folderId": null,
+      "folderId": "1786886787002-1ehedf",
       "region": "personal",
       "review": null,
       "createdAt": 1794050760000,
-      "updatedAt": 1794050841152,
+      "updatedAt": 1795535387693,
       "weather": {
         "tempC": 8.21,
         "icon": "04n",
@@ -7588,6 +7588,151 @@
       },
       "links": [],
       "elevation": 89
+    },
+    {
+      "id": "1794059549899-0gn07p",
+      "lat": 45.44152111276385,
+      "lng": -75.67293775863075,
+      "name": "Junior & the Kid",
+      "notes": "BBQ - Brisket\n116 Beechwood Ave. Rockcliffe Park, Rideau-Rockcliffe, Ottawa, Eastern Ontario, Ontario, K1M 1L6, Canada",
+      "url": "",
+      "code": "wildatoll.bokelu.nobisa",
+      "isCurrentLocation": false,
+      "markerStyle": "emoji",
+      "markerColor": "#ef4444",
+      "markerEmoji": "🍽️",
+      "photos": [],
+      "folderId": "1787071867250-ito2ux",
+      "region": "personal",
+      "review": null,
+      "createdAt": 1794059460000,
+      "updatedAt": 1795535398663,
+      "weather": {
+        "tempC": 8.52,
+        "icon": "04d",
+        "description": "broken clouds",
+        "sunrise": 1794052224000,
+        "sunset": 1794087742000,
+        "tzOffsetSec": -18000
+      },
+      "links": [],
+      "elevation": 58
+    },
+    {
+      "id": "1794332326358-keno8p",
+      "lat": 45.4015638,
+      "lng": -75.7104094,
+      "name": "Torta Boyz",
+      "notes": "Mexican Food and Wings\n354 A, Preston Street, Little Italy, Centretown, Somerset, Ottawa, Eastern Ontario, Ontario, K1S 4M7, Canada",
+      "url": "",
+      "code": "wildatoll.bokene.lakiru",
+      "isCurrentLocation": false,
+      "markerStyle": "emoji",
+      "markerColor": "#ef4444",
+      "markerEmoji": "🍽️",
+      "photos": [],
+      "folderId": "1787071867250-ito2ux",
+      "region": "personal",
+      "review": null,
+      "createdAt": 1794332280000,
+      "updatedAt": 1795535383913,
+      "weather": {
+        "tempC": 10.15,
+        "icon": "04d",
+        "description": "overcast clouds",
+        "sunrise": 1794311681000,
+        "sunset": 1794346736000,
+        "tzOffsetSec": -18000
+      },
+      "links": [],
+      "elevation": 61
+    },
+    {
+      "id": "1795004213314-kuhmqm",
+      "lat": 45.4031149,
+      "lng": -75.7255385,
+      "name": "Bakery Burger",
+      "notes": "1087, Wellington Street West, Hintonburg Shopping Area, Hintonburg, Kitchissippi, Ottawa, Eastern Ontario, Ontario, K1Y 2Y3, Canada",
+      "url": "",
+      "code": "wildatoll.bokene.nomeli",
+      "isCurrentLocation": false,
+      "markerStyle": "emoji",
+      "markerColor": "#ef4444",
+      "markerEmoji": "🍽️",
+      "photos": [],
+      "folderId": "1787071867250-ito2ux",
+      "region": "personal",
+      "review": null,
+      "createdAt": 1795004160000,
+      "updatedAt": 1795535369409,
+      "weather": {
+        "tempC": 3.13,
+        "icon": "02d",
+        "description": "few clouds",
+        "sunrise": 1795003552000,
+        "sunset": 1795037435000,
+        "tzOffsetSec": -18000
+      },
+      "links": [],
+      "elevation": 65
+    },
+    {
+      "id": "1795618861139-ts7hri",
+      "lat": 45.4268862,
+      "lng": -75.693818,
+      "name": "Beyond the Pale Byward Taproom",
+      "notes": "21, George Street, Byward Market, Lowertown, Rideau-Vanier, Ottawa, Eastern Ontario, Ontario, K1N 8W5, Canada",
+      "url": "",
+      "code": "wildatoll.bokera.riduso",
+      "isCurrentLocation": false,
+      "markerStyle": "emoji",
+      "markerColor": "#ef4444",
+      "markerEmoji": "🍺",
+      "photos": [],
+      "folderId": null,
+      "region": "personal",
+      "review": null,
+      "createdAt": 1795618800000,
+      "updatedAt": 1795618861140,
+      "weather": {
+        "tempC": -2.77,
+        "icon": "03d",
+        "description": "scattered clouds",
+        "sunrise": 1795608904000,
+        "sunset": 1795641891000,
+        "tzOffsetSec": -18000
+      },
+      "links": [],
+      "elevation": 67
+    },
+    {
+      "id": "1795711236008-8t09mw",
+      "lat": 45.249546,
+      "lng": -75.6016262,
+      "name": "Jeff Oliver",
+      "notes": "6450 Waddion Drive, Greely West, Osgoode, Ottawa, Eastern Ontario, Ontario, K4P 1B5, Canada",
+      "url": "",
+      "code": "wildatoll.bogugu.nuromi",
+      "isCurrentLocation": false,
+      "markerStyle": "emoji",
+      "markerColor": "#ef4444",
+      "markerEmoji": "🍺",
+      "photos": [],
+      "folderId": null,
+      "region": "personal",
+      "review": null,
+      "createdAt": 1795711200000,
+      "updatedAt": 1795711236010,
+      "weather": {
+        "tempC": -0.46,
+        "icon": "04d",
+        "description": "broken clouds",
+        "sunrise": 1795695324000,
+        "sunset": 1795728266000,
+        "tzOffsetSec": -18000
+      },
+      "links": [],
+      "elevation": 105
     }
   ],
   "rides": [
@@ -419842,7 +419987,7 @@
       "createdAt": 1786889041106,
       "updatedAt": 1787699374106,
       "color": "#fbbf24",
-      "hidden": true
+      "hidden": false
     },
     {
       "id": "1786886787002-1ehedf",
@@ -419878,7 +420023,7 @@
       "parentFolderId": null,
       "createdAt": 1786899999777,
       "updatedAt": 1786919619487,
-      "hidden": false
+      "hidden": true
     },
     {
       "id": "1787020450508-uk5bnh",
@@ -419894,7 +420039,7 @@
       "isTrip": false,
       "createdAt": 1787052315959,
       "updatedAt": 1787052315959,
-      "hidden": false
+      "hidden": true
     },
     {
       "id": "1787071867250-ito2ux",
@@ -419903,7 +420048,7 @@
       "isTrip": false,
       "createdAt": 1787071867250,
       "updatedAt": 1787071867250,
-      "hidden": true
+      "hidden": false
     },
     {
       "id": "1787084393613-l0gpto",
@@ -419953,137 +420098,8 @@
       "isItinerary": false,
       "createdAt": 1789155118831,
       "updatedAt": 1789155118831,
-      "color": "#a78bfa"
-    },
-    {
-      "id": "ca-prov-alberta",
-      "name": "Alberta",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695136
-    },
-    {
-      "id": "ca-prov-british-columbia",
-      "name": "British Columbia",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695136
-    },
-    {
-      "id": "ca-prov-manitoba",
-      "name": "Manitoba",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695136
-    },
-    {
-      "id": "ca-prov-new-brunswick",
-      "name": "New Brunswick",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695136
-    },
-    {
-      "id": "ca-prov-newfoundland-and-labrador",
-      "name": "Newfoundland and Labrador",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695137
-    },
-    {
-      "id": "ca-prov-nova-scotia",
-      "name": "Nova Scotia",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695137
-    },
-    {
-      "id": "ca-prov-ontario",
-      "name": "Ontario",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695137
-    },
-    {
-      "id": "ca-prov-prince-edward-island",
-      "name": "Prince Edward Island",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695137
-    },
-    {
-      "id": "ca-prov-quebec",
-      "name": "Quebec",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695138
-    },
-    {
-      "id": "ca-prov-saskatchewan",
-      "name": "Saskatchewan",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695138
-    },
-    {
-      "id": "ca-prov-northwest-territories",
-      "name": "Northwest Territories",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695138
-    },
-    {
-      "id": "ca-prov-nunavut",
-      "name": "Nunavut",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695138
-    },
-    {
-      "id": "ca-prov-yukon",
-      "name": "Yukon",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695138
+      "color": "#a78bfa",
+      "hidden": true
     },
     {
       "id": "1791576828962-y0uhql",
@@ -451112,6 +451128,136 @@
       "hidden": false
     },
     {
+      "id": "ca-prov-alberta",
+      "name": "Alberta",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695136
+    },
+    {
+      "id": "ca-prov-british-columbia",
+      "name": "British Columbia",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695136
+    },
+    {
+      "id": "ca-prov-manitoba",
+      "name": "Manitoba",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695136
+    },
+    {
+      "id": "ca-prov-new-brunswick",
+      "name": "New Brunswick",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695136
+    },
+    {
+      "id": "ca-prov-newfoundland-and-labrador",
+      "name": "Newfoundland and Labrador",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695137
+    },
+    {
+      "id": "ca-prov-nova-scotia",
+      "name": "Nova Scotia",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695137
+    },
+    {
+      "id": "ca-prov-ontario",
+      "name": "Ontario",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695137
+    },
+    {
+      "id": "ca-prov-prince-edward-island",
+      "name": "Prince Edward Island",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695137
+    },
+    {
+      "id": "ca-prov-quebec",
+      "name": "Quebec",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695138
+    },
+    {
+      "id": "ca-prov-saskatchewan",
+      "name": "Saskatchewan",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695138
+    },
+    {
+      "id": "ca-prov-northwest-territories",
+      "name": "Northwest Territories",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695138
+    },
+    {
+      "id": "ca-prov-nunavut",
+      "name": "Nunavut",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695138
+    },
+    {
+      "id": "ca-prov-yukon",
+      "name": "Yukon",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695138
+    },
+    {
       "id": "1791967578035-ce90aq",
       "name": "Shopping",
       "parentFolderId": null,
@@ -451311,8 +451457,8 @@
       "1786467126093-8uuaa0",
       "1786546520377-d82k51",
       "1786548339507-pal984",
-      "1786790691553-hyw3ii",
-      "1786790778605-xlce2w"
+      "1786790778605-xlce2w",
+      "1786790691553-hyw3ii"
     ],
     "waypointFolders": [
       "1786874999568-tn77id",
@@ -451434,7 +451580,7 @@
   },
   "settings": {
     "baseLayer": "street",
-    "mapOrientation": "north",
+    "mapOrientation": "free",
     "weather": {
       "precip": false,
       "clouds": false,
@@ -451474,14 +451620,14 @@
       "🛒",
       "⛺",
       "🥾",
-      "🏞️",
-      "🌅",
       "🚰",
       "⚓",
       "🏨",
       "🛖",
       "🏥",
       "⚠️",
+      "🏞️",
+      "🌅",
       "⭐️",
       "🗿",
       "✈️",
@@ -451493,13 +451639,13 @@
       "🚙",
       "🚚",
       "🚛",
+      "🛥️",
       "🛻",
       "🚐",
       "🏍️",
       "🚲",
       "⛵",
       "🚤",
-      "🛥️",
       "🚢",
       "⛴️",
       "🏖️",
@@ -451570,11 +451716,10 @@
     ],
     "favoriteIcons": [
       "🍽️",
-      "⛽",
-      "☕",
-      "🛒",
-      "🥾",
+      "🚲",
+      "🏖️",
       "⛺",
+      "☕",
       "🍺"
     ],
     "customWaypointIcons": [],
@@ -451629,13 +451774,12 @@
       "favoriteIds": [
         "lm_mttztlsb2os5y8",
         "lm_migrated",
-        "",
-        "lm_mttb8bi7g36246"
-      ],
-      "chosen": true
+        "lm_mttb8bi7g36246",
+        ""
+      ]
     },
     "connect": {
-      "myDeviceId": "dev_mvy5eiu6vphv6n",
+      "myDeviceId": null,
       "myDisplayName": "",
       "firebaseConfig": null,
       "shareLocation": true,
