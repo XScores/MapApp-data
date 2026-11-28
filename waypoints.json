@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-11-28T13:51:21.256Z",
+  "exportedAt": "2026-11-28T13:52:14.639Z",
   "waypoints": [
     {
       "id": "1785529759516-o1khlp",
@@ -7689,11 +7689,11 @@
       "markerColor": "#ef4444",
       "markerEmoji": "🍺",
       "photos": [],
-      "folderId": null,
+      "folderId": "1787071867250-ito2ux",
       "region": "personal",
       "review": null,
       "createdAt": 1795618800000,
-      "updatedAt": 1795618861140,
+      "updatedAt": 1795873914948,
       "weather": {
         "tempC": -2.77,
         "icon": "03d",
@@ -7718,11 +7718,11 @@
       "markerColor": "#ef4444",
       "markerEmoji": "🍺",
       "photos": [],
-      "folderId": null,
+      "folderId": "1786889041106-wtoqp1",
       "region": "personal",
       "review": null,
       "createdAt": 1795711200000,
-      "updatedAt": 1795711236010,
+      "updatedAt": 1795873920781,
       "weather": {
         "tempC": -0.46,
         "icon": "04d",
