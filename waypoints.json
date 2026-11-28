@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-11-07T11:27:28.012Z",
+  "exportedAt": "2026-11-28T13:49:43.112Z",
   "waypoints": [
     {
       "id": "1785529759516-o1khlp",
@@ -5649,12 +5649,13 @@
         "tags": []
       },
       "createdAt": 1788187200000,
-      "updatedAt": 1788347568232,
+      "updatedAt": 1793446810053,
       "weather": {
         "tempC": 18.86,
         "icon": "04d",
         "description": "broken clouds"
-      }
+      },
+      "elevation": 176
     },
     {
       "id": "1788187489295-iuxdky",
@@ -5672,12 +5673,13 @@
       "folderId": "1788187727708-yuymtw",
       "review": null,
       "createdAt": 1788187260000,
-      "updatedAt": 1788187757742,
+      "updatedAt": 1793446782466,
       "weather": {
         "tempC": 18.92,
         "icon": "04d",
         "description": "broken clouds"
-      }
+      },
+      "elevation": 181
     },
     {
       "id": "1788187558279-d4taln",
@@ -5699,12 +5701,13 @@
       "folderId": "1788187727708-yuymtw",
       "review": null,
       "createdAt": 1788187500000,
-      "updatedAt": 1788189509020,
+      "updatedAt": 1793446772972,
       "weather": {
         "tempC": 18.92,
         "icon": "04d",
         "description": "broken clouds"
-      }
+      },
+      "elevation": 183
     },
     {
       "id": "1788189807954-zgeram",
@@ -5742,7 +5745,7 @@
         }
       ],
       "createdAt": 1788189780000,
-      "updatedAt": 1788209321408,
+      "updatedAt": 1793446775769,
       "weather": {
         "tempC": 20.29,
         "icon": "04n",
@@ -5760,7 +5763,8 @@
         "phone": "",
         "email": "",
         "tags": []
-      }
+      },
+      "elevation": 179
     },
     {
       "id": "1788190106329-4yaipn",
@@ -5776,14 +5780,15 @@
       "folderId": "1788187727708-yuymtw",
       "photos": [],
       "createdAt": 1788190080000,
-      "updatedAt": 1788286594624,
+      "updatedAt": 1793446799416,
       "weather": {
         "tempC": 15.7,
         "icon": "04d",
         "description": "overcast clouds"
       },
       "url": "",
-      "review": null
+      "review": null,
+      "elevation": 183
     },
     {
       "id": "1788191260449-97ylrg",
@@ -5799,7 +5804,7 @@
       "folderId": "1788187727708-yuymtw",
       "photos": [],
       "createdAt": 1788191220000,
-      "updatedAt": 1788207919144,
+      "updatedAt": 1793446803211,
       "weather": {
         "tempC": 15.05,
         "icon": "04d",
@@ -5817,7 +5822,8 @@
         "phone": "",
         "email": "",
         "tags": []
-      }
+      },
+      "elevation": 184
     },
     {
       "id": "1788192074584-ml268d",
@@ -5840,7 +5846,7 @@
         }
       ],
       "createdAt": 1788192060000,
-      "updatedAt": 1788209169511,
+      "updatedAt": 1793446805010,
       "weather": {
         "tempC": 15.21,
         "icon": "04d",
@@ -5858,7 +5864,8 @@
         "phone": "",
         "email": "",
         "tags": []
-      }
+      },
+      "elevation": 155
     },
     {
       "id": "1788193293531-i0znw2",
@@ -5893,7 +5900,7 @@
         }
       ],
       "createdAt": 1788193260000,
-      "updatedAt": 1788278993808,
+      "updatedAt": 1793446777964,
       "weather": {
         "tempC": 15.21,
         "icon": "04d",
@@ -5911,7 +5918,8 @@
         "phone": "",
         "email": "",
         "tags": []
-      }
+      },
+      "elevation": 145
     },
     {
       "id": "1788194014964-m82ut1",
@@ -5940,7 +5948,7 @@
         }
       ],
       "createdAt": 1788193980000,
-      "updatedAt": 1788209212279,
+      "updatedAt": 1793446814484,
       "weather": {
         "tempC": 15.21,
         "icon": "04d",
@@ -5958,7 +5966,8 @@
         "phone": "",
         "email": "",
         "tags": []
-      }
+      },
+      "elevation": 156
     },
     {
       "id": "1788194609726-p41zbr",
@@ -5974,14 +5983,15 @@
       "folderId": "1788187727708-yuymtw",
       "photos": [],
       "createdAt": 1788194580000,
-      "updatedAt": 1788209405050,
+      "updatedAt": 1793446780507,
       "weather": {
         "tempC": 15.29,
         "icon": "04d",
         "description": "overcast clouds"
       },
       "url": "",
-      "review": null
+      "review": null,
+      "elevation": 157
     },
     {
       "id": "1788194788294-o5k7h5",
@@ -6021,14 +6031,15 @@
       "folderId": "1788187727708-yuymtw",
       "photos": [],
       "createdAt": 1788196740000,
-      "updatedAt": 1788209135992,
+      "updatedAt": 1793446808011,
       "weather": {
         "tempC": 15.24,
         "icon": "04d",
         "description": "overcast clouds"
       },
       "url": "",
-      "review": null
+      "review": null,
+      "elevation": 149
     },
     {
       "id": "1788276082833-g9sz7r",
@@ -6044,7 +6055,7 @@
       "folderId": "1788187727708-yuymtw",
       "photos": [],
       "createdAt": 1788276060000,
-      "updatedAt": 1792449424495,
+      "updatedAt": 1793576660006,
       "weather": {
         "tempC": 22.9,
         "icon": "04d",
@@ -6052,7 +6063,8 @@
       },
       "url": "",
       "review": null,
-      "elevation": 186
+      "elevation": 186,
+      "favorite": false
     },
     {
       "id": "1788280375560-3dcqx2",
@@ -6068,14 +6080,15 @@
       "folderId": "1788187727708-yuymtw",
       "photos": [],
       "createdAt": 1788280320000,
-      "updatedAt": 1788356401242,
+      "updatedAt": 1793446801250,
       "weather": {
         "tempC": 22.71,
         "icon": "04d",
         "description": "broken clouds"
       },
       "url": "",
-      "review": null
+      "review": null,
+      "elevation": 181
     },
     {
       "id": "1788353523697-bjcomu",
@@ -6093,12 +6106,13 @@
       "folderId": "1788187727708-yuymtw",
       "review": null,
       "createdAt": 1788353280000,
-      "updatedAt": 1788353523701,
+      "updatedAt": 1793446812049,
       "weather": {
         "tempC": 17.45,
         "icon": "04d",
         "description": "overcast clouds"
-      }
+      },
+      "elevation": 182
     },
     {
       "id": "1788375363659-ej21g0",
@@ -6114,14 +6128,15 @@
       "folderId": "1786886787002-1ehedf",
       "photos": [],
       "createdAt": 1788375360000,
-      "updatedAt": 1788440148268,
+      "updatedAt": 1793534295527,
       "weather": {
         "tempC": 18.9,
         "icon": "04d",
         "description": "broken clouds"
       },
       "url": "",
-      "review": null
+      "review": null,
+      "elevation": 156
     },
     {
       "id": "1788728236634-hi7zz2",
@@ -6428,7 +6443,7 @@
     },
     {
       "id": "wp_mv1el4iqjy7owr",
-      "name": "07 - Chez Lucien",
+      "name": "08 - Chez Lucien",
       "lat": 45.43003,
       "lng": -75.69134,
       "code": "wildatoll.bokera.sededa",
@@ -6437,8 +6452,8 @@
       "category": "food",
       "icon": "🍔",
       "estimatedTimeMinutes": 60,
-      "order": 7,
-      "itineraryOrder": 6,
+      "order": 8,
+      "itineraryOrder": 7,
       "folderId": "1791576828962-qrk68q",
       "markerStyle": "emoji",
       "markerEmoji": "🍔",
@@ -6447,12 +6462,12 @@
       "weather": null,
       "aiGenerated": true,
       "createdAt": 1791576828962,
-      "updatedAt": 1791636239204,
+      "updatedAt": 1793534209090,
       "itineraryDayId": "1791576828962-qrk68q"
     },
     {
       "id": "wp_mv1el4irnemugr",
-      "name": "01 - ByWard Market Square",
+      "name": "02 - ByWard Market Square",
       "lat": 45.42841,
       "lng": -75.69176,
       "code": "wildatoll.bokera.rigoru",
@@ -6461,8 +6476,8 @@
       "category": "shopping",
       "icon": "🥖",
       "estimatedTimeMinutes": 60,
-      "order": 1,
-      "itineraryOrder": 0,
+      "order": 2,
+      "itineraryOrder": 1,
       "folderId": "1791576828962-qrk68q",
       "markerStyle": "emoji",
       "markerEmoji": "🥖",
@@ -6471,12 +6486,12 @@
       "weather": null,
       "aiGenerated": true,
       "createdAt": 1791576828963,
-      "updatedAt": 1791636239204,
+      "updatedAt": 1793534209090,
       "itineraryDayId": "1791576828962-qrk68q"
     },
     {
       "id": "wp_mv1el4isrc83qv",
-      "name": "04 - Major's Hill Park",
+      "name": "05 - Major's Hill Park",
       "lat": 45.42777,
       "lng": -75.69707,
       "code": "wildatoll.bokere.bufufu",
@@ -6485,8 +6500,8 @@
       "category": "outdoor",
       "icon": "🍁",
       "estimatedTimeMinutes": 45,
-      "order": 4,
-      "itineraryOrder": 3,
+      "order": 5,
+      "itineraryOrder": 4,
       "folderId": "1791576828962-qrk68q",
       "markerStyle": "emoji",
       "markerEmoji": "🍁",
@@ -6495,12 +6510,12 @@
       "weather": null,
       "aiGenerated": true,
       "createdAt": 1791576828964,
-      "updatedAt": 1791636239204,
+      "updatedAt": 1793534209090,
       "itineraryDayId": "1791576828962-qrk68q"
     },
     {
       "id": "wp_mv1el4issoumvn",
-      "name": "02 - Rideau Canal National Historic Site (Ottawa Locks)",
+      "name": "03 - Rideau Canal National Historic Site (Ottawa Locks)",
       "lat": 45.42621,
       "lng": -75.69747,
       "code": "wildatoll.bokere.bukima",
@@ -6509,8 +6524,8 @@
       "category": "historic",
       "icon": "⛵",
       "estimatedTimeMinutes": 45,
-      "order": 2,
-      "itineraryOrder": 1,
+      "order": 3,
+      "itineraryOrder": 2,
       "folderId": "1791576828962-qrk68q",
       "markerStyle": "emoji",
       "markerEmoji": "⛵",
@@ -6519,12 +6534,12 @@
       "weather": null,
       "aiGenerated": true,
       "createdAt": 1791576828965,
-      "updatedAt": 1791636239204,
+      "updatedAt": 1793534209090,
       "itineraryDayId": "1791576828962-qrk68q"
     },
     {
       "id": "wp_mv1el4is5lca5d",
-      "name": "03 - Parliament Hill",
+      "name": "04 - Parliament Hill",
       "lat": 45.42481,
       "lng": -75.69966,
       "code": "wildatoll.bokera.gonufe",
@@ -6533,8 +6548,8 @@
       "category": "historic",
       "icon": "🏛️",
       "estimatedTimeMinutes": 75,
-      "order": 3,
-      "itineraryOrder": 2,
+      "order": 4,
+      "itineraryOrder": 3,
       "folderId": "1791576828962-qrk68q",
       "markerStyle": "emoji",
       "markerEmoji": "🏛️",
@@ -6543,12 +6558,12 @@
       "weather": null,
       "aiGenerated": true,
       "createdAt": 1791576828966,
-      "updatedAt": 1791636239204,
+      "updatedAt": 1793534209090,
       "itineraryDayId": "1791576828962-qrk68q"
     },
     {
       "id": "wp_mv1el4is0jky0v",
-      "name": "05 - National Gallery of Canada",
+      "name": "06 - National Gallery of Canada",
       "lat": 45.42957,
       "lng": -75.69874,
       "code": "wildatoll.bokere.bolemu",
@@ -6557,8 +6572,8 @@
       "category": "culture",
       "icon": "🎨",
       "estimatedTimeMinutes": 105,
-      "order": 5,
-      "itineraryOrder": 4,
+      "order": 6,
+      "itineraryOrder": 5,
       "folderId": "1791576828962-qrk68q",
       "markerStyle": "emoji",
       "markerEmoji": "🎨",
@@ -6567,12 +6582,12 @@
       "weather": null,
       "aiGenerated": true,
       "createdAt": 1791576828967,
-      "updatedAt": 1791636239204,
+      "updatedAt": 1793534209090,
       "itineraryDayId": "1791576828962-qrk68q"
     },
     {
       "id": "wp_mv1el4ispgka5c",
-      "name": "06 - Nepean Point",
+      "name": "07 - Nepean Point",
       "lat": 45.43088,
       "lng": -75.70112,
       "code": "wildatoll.bokere.bomoki",
@@ -6581,8 +6596,8 @@
       "category": "viewpoint",
       "icon": "🌅",
       "estimatedTimeMinutes": 30,
-      "order": 6,
-      "itineraryOrder": 5,
+      "order": 7,
+      "itineraryOrder": 6,
       "folderId": "1791576828962-qrk68q",
       "markerStyle": "emoji",
       "markerEmoji": "🌅",
@@ -6591,7 +6606,7 @@
       "weather": null,
       "aiGenerated": true,
       "createdAt": 1791576828968,
-      "updatedAt": 1791636239204,
+      "updatedAt": 1793534209090,
       "itineraryDayId": "1791576828962-qrk68q"
     },
     {
@@ -6788,7 +6803,7 @@
     },
     {
       "id": "wp_mv1el4iva5eyu2",
-      "name": "Dominion Arboretum",
+      "name": "01 - Dominion Arboretum",
       "lat": 45.39054,
       "lng": -75.70395,
       "code": "wildatoll.bokene.modana",
@@ -6797,16 +6812,30 @@
       "category": "outdoor",
       "icon": "🌳",
       "estimatedTimeMinutes": 60,
-      "order": 4,
-      "folderId": "1791576828962-y0uhql",
+      "order": 1,
+      "folderId": "1791576828962-qrk68q",
       "markerStyle": "emoji",
       "markerEmoji": "🌳",
       "markerColor": "#34d399",
       "photos": [],
       "weather": null,
       "aiGenerated": true,
-      "createdAt": 1791576828977,
-      "updatedAt": 1791741878220
+      "createdAt": 1791576780000,
+      "updatedAt": 1793534209090,
+      "review": {
+        "name": "Dominion Arboretum",
+        "rating": null,
+        "ambianceRating": 5,
+        "cleanlinessRating": null,
+        "locationTag": "Rideau Canal Western Pathway, Ottawa, Ontario, CA",
+        "priceLevel": 1,
+        "hours": "",
+        "phone": "",
+        "email": "",
+        "tags": []
+      },
+      "itineraryDayId": "1791576828962-qrk68q",
+      "itineraryOrder": 0
     },
     {
       "id": "wp_mv1el4ivl129z0",
@@ -6931,60 +6960,6 @@
       "updatedAt": 1791741878218
     },
     {
-      "id": "1791898341114-wvakjw",
-      "lat": 45.4587025,
-      "lng": -75.4880887,
-      "name": "Asian Wok - Orleans",
-      "notes": "Supposedly great egg rolls for a reasonable price. By FarmBoy across form Orleans Burger King",
-      "url": "https://asiawokorleans.ca/",
-      "code": "wildatoll.befasi.kuride",
-      "isCurrentLocation": false,
-      "markerStyle": "emoji",
-      "markerColor": "#ef4444",
-      "markerEmoji": "🍽️",
-      "photos": [],
-      "folderId": "1787071867250-ito2ux",
-      "review": null,
-      "createdAt": 1791898140000,
-      "updatedAt": 1792451770548,
-      "weather": {
-        "tempC": 5.28,
-        "icon": "10d",
-        "description": "moderate rain",
-        "sunrise": 1791890117000,
-        "sunset": 1791930046000,
-        "tzOffsetSec": -14400
-      },
-      "elevation": 89
-    },
-    {
-      "id": "1791967147010-9mk1qp",
-      "lat": 45.346176,
-      "lng": -75.7287943,
-      "name": "Borderline Outdoors",
-      "notes": "",
-      "url": "",
-      "code": "wildatoll.bogoke.fediga",
-      "isCurrentLocation": false,
-      "markerStyle": "emoji",
-      "markerColor": "#f59e0b",
-      "markerEmoji": "⛺",
-      "photos": [],
-      "folderId": "1786889041106-wtoqp1",
-      "review": null,
-      "createdAt": 1791967080000,
-      "updatedAt": 1791967551195,
-      "weather": {
-        "tempC": 7.16,
-        "icon": "04n",
-        "description": "overcast clouds",
-        "sunrise": 1791976646000,
-        "sunset": 1792016403000,
-        "tzOffsetSec": -14400
-      },
-      "elevation": 94
-    },
-    {
       "id": "1792012725621-ek32gf",
       "lat": 45.4426426,
       "lng": -75.6440628,
@@ -7021,6 +6996,74 @@
         "tzOffsetSec": -14400
       },
       "elevation": 82
+    },
+    {
+      "id": "1791898341114-wvakjw",
+      "lat": 45.4587025,
+      "lng": -75.4880887,
+      "name": "Asian Wok - Orleans",
+      "notes": "Great egg rolls for a reasonable price. By FarmBoy across from Orleans Burger King",
+      "url": "https://asiawokorleans.ca/",
+      "code": "wildatoll.befasi.kuride",
+      "isCurrentLocation": false,
+      "markerStyle": "emoji",
+      "markerColor": "#ef4444",
+      "markerEmoji": "🍽️",
+      "photos": [],
+      "folderId": "1787071867250-ito2ux",
+      "review": {
+        "name": "Asian Wok - Orleans",
+        "rating": null,
+        "ambianceRating": null,
+        "cleanlinessRating": null,
+        "locationTag": "",
+        "priceLevel": 1,
+        "hours": "",
+        "phone": "",
+        "email": "",
+        "tags": []
+      },
+      "createdAt": 1791898140000,
+      "updatedAt": 1795873768386,
+      "weather": {
+        "tempC": 5.28,
+        "icon": "10d",
+        "description": "moderate rain",
+        "sunrise": 1791890117000,
+        "sunset": 1791930046000,
+        "tzOffsetSec": -14400
+      },
+      "elevation": 89,
+      "links": [
+        "https://asiawokorleans.ca/"
+      ]
+    },
+    {
+      "id": "1791967147010-9mk1qp",
+      "lat": 45.346176,
+      "lng": -75.7287943,
+      "name": "Borderline Outdoors",
+      "notes": "",
+      "url": "",
+      "code": "wildatoll.bogoke.fediga",
+      "isCurrentLocation": false,
+      "markerStyle": "emoji",
+      "markerColor": "#f59e0b",
+      "markerEmoji": "⛺",
+      "photos": [],
+      "folderId": "1786889041106-wtoqp1",
+      "review": null,
+      "createdAt": 1791967080000,
+      "updatedAt": 1791967551195,
+      "weather": {
+        "tempC": 7.16,
+        "icon": "04n",
+        "description": "overcast clouds",
+        "sunrise": 1791976646000,
+        "sunset": 1792016403000,
+        "tzOffsetSec": -14400
+      },
+      "elevation": 94
     },
     {
       "id": "1792404723141-1q4wva",
@@ -419799,7 +419842,7 @@
       "createdAt": 1786889041106,
       "updatedAt": 1787699374106,
       "color": "#fbbf24",
-      "hidden": false
+      "hidden": true
     },
     {
       "id": "1786886787002-1ehedf",
@@ -419835,7 +419878,7 @@
       "parentFolderId": null,
       "createdAt": 1786899999777,
       "updatedAt": 1786919619487,
-      "hidden": true
+      "hidden": false
     },
     {
       "id": "1787020450508-uk5bnh",
@@ -419851,7 +419894,7 @@
       "isTrip": false,
       "createdAt": 1787052315959,
       "updatedAt": 1787052315959,
-      "hidden": true
+      "hidden": false
     },
     {
       "id": "1787071867250-ito2ux",
@@ -419860,7 +419903,7 @@
       "isTrip": false,
       "createdAt": 1787071867250,
       "updatedAt": 1787071867250,
-      "hidden": false
+      "hidden": true
     },
     {
       "id": "1787084393613-l0gpto",
@@ -419910,8 +419953,137 @@
       "isItinerary": false,
       "createdAt": 1789155118831,
       "updatedAt": 1789155118831,
-      "color": "#a78bfa",
-      "hidden": true
+      "color": "#a78bfa"
+    },
+    {
+      "id": "ca-prov-alberta",
+      "name": "Alberta",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695136
+    },
+    {
+      "id": "ca-prov-british-columbia",
+      "name": "British Columbia",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695136
+    },
+    {
+      "id": "ca-prov-manitoba",
+      "name": "Manitoba",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695136
+    },
+    {
+      "id": "ca-prov-new-brunswick",
+      "name": "New Brunswick",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695136
+    },
+    {
+      "id": "ca-prov-newfoundland-and-labrador",
+      "name": "Newfoundland and Labrador",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695137
+    },
+    {
+      "id": "ca-prov-nova-scotia",
+      "name": "Nova Scotia",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695137
+    },
+    {
+      "id": "ca-prov-ontario",
+      "name": "Ontario",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695137
+    },
+    {
+      "id": "ca-prov-prince-edward-island",
+      "name": "Prince Edward Island",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695137
+    },
+    {
+      "id": "ca-prov-quebec",
+      "name": "Quebec",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695138
+    },
+    {
+      "id": "ca-prov-saskatchewan",
+      "name": "Saskatchewan",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695138
+    },
+    {
+      "id": "ca-prov-northwest-territories",
+      "name": "Northwest Territories",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695138
+    },
+    {
+      "id": "ca-prov-nunavut",
+      "name": "Nunavut",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695138
+    },
+    {
+      "id": "ca-prov-yukon",
+      "name": "Yukon",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1789986681732,
+      "updatedAt": 1791799695138
     },
     {
       "id": "1791576828962-y0uhql",
@@ -450940,136 +451112,6 @@
       "hidden": false
     },
     {
-      "id": "ca-prov-alberta",
-      "name": "Alberta",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695136
-    },
-    {
-      "id": "ca-prov-british-columbia",
-      "name": "British Columbia",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695136
-    },
-    {
-      "id": "ca-prov-manitoba",
-      "name": "Manitoba",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695136
-    },
-    {
-      "id": "ca-prov-new-brunswick",
-      "name": "New Brunswick",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695136
-    },
-    {
-      "id": "ca-prov-newfoundland-and-labrador",
-      "name": "Newfoundland and Labrador",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695137
-    },
-    {
-      "id": "ca-prov-nova-scotia",
-      "name": "Nova Scotia",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695137
-    },
-    {
-      "id": "ca-prov-ontario",
-      "name": "Ontario",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695137
-    },
-    {
-      "id": "ca-prov-prince-edward-island",
-      "name": "Prince Edward Island",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695137
-    },
-    {
-      "id": "ca-prov-quebec",
-      "name": "Quebec",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695138
-    },
-    {
-      "id": "ca-prov-saskatchewan",
-      "name": "Saskatchewan",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695138
-    },
-    {
-      "id": "ca-prov-northwest-territories",
-      "name": "Northwest Territories",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695138
-    },
-    {
-      "id": "ca-prov-nunavut",
-      "name": "Nunavut",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695138
-    },
-    {
-      "id": "ca-prov-yukon",
-      "name": "Yukon",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695138
-    },
-    {
       "id": "1791967578035-ce90aq",
       "name": "Shopping",
       "parentFolderId": null,
@@ -451252,7 +451294,9 @@
       "wp_mv14kktp46zapd",
       "wp_mv14kktp6459e6",
       "wp_mv14kktp4dli5v",
-      "wp_mv14kktpy8rygj"
+      "wp_mv14kktpy8rygj",
+      "1793531605400-akx0l0",
+      "1793534239331-i0btar"
     ],
     "rides": [
       "1786466212086-8xbwdi",
@@ -451267,8 +451311,8 @@
       "1786467126093-8uuaa0",
       "1786546520377-d82k51",
       "1786548339507-pal984",
-      "1786790778605-xlce2w",
-      "1786790691553-hyw3ii"
+      "1786790691553-hyw3ii",
+      "1786790778605-xlce2w"
     ],
     "waypointFolders": [
       "1786874999568-tn77id",
@@ -451390,7 +451434,7 @@
   },
   "settings": {
     "baseLayer": "street",
-    "mapOrientation": "free",
+    "mapOrientation": "north",
     "weather": {
       "precip": false,
       "clouds": false,
@@ -451430,14 +451474,14 @@
       "🛒",
       "⛺",
       "🥾",
+      "🏞️",
+      "🌅",
       "🚰",
       "⚓",
       "🏨",
       "🛖",
       "🏥",
       "⚠️",
-      "🏞️",
-      "🌅",
       "⭐️",
       "🗿",
       "✈️",
@@ -451449,13 +451493,13 @@
       "🚙",
       "🚚",
       "🚛",
-      "🛥️",
       "🛻",
       "🚐",
       "🏍️",
       "🚲",
       "⛵",
       "🚤",
+      "🛥️",
       "🚢",
       "⛴️",
       "🏖️",
@@ -451526,10 +451570,11 @@
     ],
     "favoriteIcons": [
       "🍽️",
-      "🚲",
-      "🏖️",
-      "⛺",
+      "⛽",
       "☕",
+      "🛒",
+      "🥾",
+      "⛺",
       "🍺"
     ],
     "customWaypointIcons": [],
@@ -451584,12 +451629,13 @@
       "favoriteIds": [
         "lm_mttztlsb2os5y8",
         "lm_migrated",
-        "lm_mttb8bi7g36246",
-        ""
-      ]
+        "",
+        "lm_mttb8bi7g36246"
+      ],
+      "chosen": true
     },
     "connect": {
-      "myDeviceId": null,
+      "myDeviceId": "dev_mvy5eiu6vphv6n",
       "myDisplayName": "",
       "firebaseConfig": null,
       "shareLocation": true,
