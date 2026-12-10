@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-08T01:12:19.808Z",
+  "exportedAt": "2026-12-10T00:20:57.369Z",
   "waypoints": [
     {
       "id": "1785529759516-o1khlp",
@@ -419976,6 +419976,646 @@
   ],
   "waypointFolders": [
     {
+      "id": "ca-prov-alberta",
+      "name": "Alberta",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "ca-prov-british-columbia",
+      "name": "British Columbia",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "ca-prov-manitoba",
+      "name": "Manitoba",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "ca-prov-new-brunswick",
+      "name": "New Brunswick",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "ca-prov-newfoundland-and-labrador",
+      "name": "Newfoundland and Labrador",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "ca-prov-nova-scotia",
+      "name": "Nova Scotia",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "ca-prov-ontario",
+      "name": "Ontario",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "ca-prov-prince-edward-island",
+      "name": "Prince Edward Island",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "ca-prov-quebec",
+      "name": "Quebec",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "ca-prov-saskatchewan",
+      "name": "Saskatchewan",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "ca-prov-northwest-territories",
+      "name": "Northwest Territories",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "ca-prov-nunavut",
+      "name": "Nunavut",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "ca-prov-yukon",
+      "name": "Yukon",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "canada",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-alabama",
+      "name": "Alabama",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-alaska",
+      "name": "Alaska",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-arizona",
+      "name": "Arizona",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-arkansas",
+      "name": "Arkansas",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-california",
+      "name": "California",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-colorado",
+      "name": "Colorado",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-connecticut",
+      "name": "Connecticut",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-delaware",
+      "name": "Delaware",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-district-of-columbia",
+      "name": "District of Columbia",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-florida",
+      "name": "Florida",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-georgia",
+      "name": "Georgia",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-hawaii",
+      "name": "Hawaii",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-idaho",
+      "name": "Idaho",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-illinois",
+      "name": "Illinois",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-indiana",
+      "name": "Indiana",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-iowa",
+      "name": "Iowa",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-kansas",
+      "name": "Kansas",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-kentucky",
+      "name": "Kentucky",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-louisiana",
+      "name": "Louisiana",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-maine",
+      "name": "Maine",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-maryland",
+      "name": "Maryland",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-massachusetts",
+      "name": "Massachusetts",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-michigan",
+      "name": "Michigan",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-minnesota",
+      "name": "Minnesota",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-mississippi",
+      "name": "Mississippi",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-missouri",
+      "name": "Missouri",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-montana",
+      "name": "Montana",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-nebraska",
+      "name": "Nebraska",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-nevada",
+      "name": "Nevada",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-new-hampshire",
+      "name": "New Hampshire",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-new-jersey",
+      "name": "New Jersey",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-new-mexico",
+      "name": "New Mexico",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-new-york",
+      "name": "New York",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-north-carolina",
+      "name": "North Carolina",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-north-dakota",
+      "name": "North Dakota",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-ohio",
+      "name": "Ohio",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-oklahoma",
+      "name": "Oklahoma",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-oregon",
+      "name": "Oregon",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-pennsylvania",
+      "name": "Pennsylvania",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-rhode-island",
+      "name": "Rhode Island",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-south-carolina",
+      "name": "South Carolina",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-south-dakota",
+      "name": "South Dakota",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-tennessee",
+      "name": "Tennessee",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-texas",
+      "name": "Texas",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-utah",
+      "name": "Utah",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-vermont",
+      "name": "Vermont",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-virginia",
+      "name": "Virginia",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-washington",
+      "name": "Washington",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-west-virginia",
+      "name": "West Virginia",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-wisconsin",
+      "name": "Wisconsin",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
+      "id": "us-state-wyoming",
+      "name": "Wyoming",
+      "parentFolderId": null,
+      "isTrip": false,
+      "isItinerary": false,
+      "region": "usa",
+      "createdAt": 1796776014163,
+      "updatedAt": 1796776014163
+    },
+    {
       "id": "1786886537675-6cito7",
       "name": "Crotch Lake",
       "createdAt": 1786886537675,
@@ -451158,136 +451798,6 @@
       "hidden": false
     },
     {
-      "id": "ca-prov-alberta",
-      "name": "Alberta",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695136
-    },
-    {
-      "id": "ca-prov-british-columbia",
-      "name": "British Columbia",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695136
-    },
-    {
-      "id": "ca-prov-manitoba",
-      "name": "Manitoba",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695136
-    },
-    {
-      "id": "ca-prov-new-brunswick",
-      "name": "New Brunswick",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695136
-    },
-    {
-      "id": "ca-prov-newfoundland-and-labrador",
-      "name": "Newfoundland and Labrador",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695137
-    },
-    {
-      "id": "ca-prov-nova-scotia",
-      "name": "Nova Scotia",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695137
-    },
-    {
-      "id": "ca-prov-ontario",
-      "name": "Ontario",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695137
-    },
-    {
-      "id": "ca-prov-prince-edward-island",
-      "name": "Prince Edward Island",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695137
-    },
-    {
-      "id": "ca-prov-quebec",
-      "name": "Quebec",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695138
-    },
-    {
-      "id": "ca-prov-saskatchewan",
-      "name": "Saskatchewan",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695138
-    },
-    {
-      "id": "ca-prov-northwest-territories",
-      "name": "Northwest Territories",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695138
-    },
-    {
-      "id": "ca-prov-nunavut",
-      "name": "Nunavut",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695138
-    },
-    {
-      "id": "ca-prov-yukon",
-      "name": "Yukon",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "canada",
-      "createdAt": 1789986681732,
-      "updatedAt": 1791799695138
-    },
-    {
       "id": "1791967578035-ce90aq",
       "name": "Shopping",
       "parentFolderId": null,
@@ -451298,516 +451808,6 @@
       "updatedAt": 1791967578035,
       "color": "#fbbf24",
       "hidden": true
-    },
-    {
-      "id": "us-state-alabama",
-      "name": "Alabama",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-alaska",
-      "name": "Alaska",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-arizona",
-      "name": "Arizona",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-arkansas",
-      "name": "Arkansas",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-california",
-      "name": "California",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-colorado",
-      "name": "Colorado",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-connecticut",
-      "name": "Connecticut",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-delaware",
-      "name": "Delaware",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-district-of-columbia",
-      "name": "District of Columbia",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-florida",
-      "name": "Florida",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-georgia",
-      "name": "Georgia",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-hawaii",
-      "name": "Hawaii",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-idaho",
-      "name": "Idaho",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-illinois",
-      "name": "Illinois",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-indiana",
-      "name": "Indiana",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-iowa",
-      "name": "Iowa",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-kansas",
-      "name": "Kansas",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-kentucky",
-      "name": "Kentucky",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-louisiana",
-      "name": "Louisiana",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-maine",
-      "name": "Maine",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-maryland",
-      "name": "Maryland",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-massachusetts",
-      "name": "Massachusetts",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-michigan",
-      "name": "Michigan",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-minnesota",
-      "name": "Minnesota",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-mississippi",
-      "name": "Mississippi",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-missouri",
-      "name": "Missouri",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-montana",
-      "name": "Montana",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-nebraska",
-      "name": "Nebraska",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-nevada",
-      "name": "Nevada",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-new-hampshire",
-      "name": "New Hampshire",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-new-jersey",
-      "name": "New Jersey",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-new-mexico",
-      "name": "New Mexico",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-new-york",
-      "name": "New York",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-north-carolina",
-      "name": "North Carolina",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-north-dakota",
-      "name": "North Dakota",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-ohio",
-      "name": "Ohio",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-oklahoma",
-      "name": "Oklahoma",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-oregon",
-      "name": "Oregon",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-pennsylvania",
-      "name": "Pennsylvania",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-rhode-island",
-      "name": "Rhode Island",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-south-carolina",
-      "name": "South Carolina",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-south-dakota",
-      "name": "South Dakota",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-tennessee",
-      "name": "Tennessee",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-texas",
-      "name": "Texas",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-utah",
-      "name": "Utah",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-vermont",
-      "name": "Vermont",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-virginia",
-      "name": "Virginia",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-washington",
-      "name": "Washington",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-west-virginia",
-      "name": "West Virginia",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-wisconsin",
-      "name": "Wisconsin",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
-    },
-    {
-      "id": "us-state-wyoming",
-      "name": "Wyoming",
-      "parentFolderId": null,
-      "isTrip": false,
-      "isItinerary": false,
-      "region": "usa",
-      "createdAt": 1795892183448,
-      "updatedAt": 1795892183448
     }
   ],
   "rideFolders": [
@@ -452121,9 +452121,9 @@
   },
   "settings": {
     "baseLayer": "street",
-    "mapOrientation": "free",
+    "mapOrientation": "north",
     "weather": {
-      "precip": true,
+      "precip": false,
       "clouds": false,
       "temp": false
     },
@@ -452142,7 +452142,7 @@
     "showCoords": false,
     "hexGrid": false,
     "precisionHexRes": 0,
-    "precisionHexMaxZoomOnly": true,
+    "precisionHexMaxZoomOnly": false,
     "res1Hex": false,
     "res1ShowH3Index": true,
     "res1ShowWords": false,
@@ -452154,25 +452154,19 @@
       "🚗",
       "🚻",
       "🍽️",
-      "🍨",
-      "🥪",
-      "🍔",
       "☕",
       "🍺",
-      "🍸",
       "🛒",
       "⛺",
       "🥾",
+      "🏞️",
       "🚰",
       "⚓",
       "🏨",
       "🛖",
       "🏥",
       "⚠️",
-      "🏞️",
-      "🌅",
       "⭐️",
-      "🗿",
       "✈️",
       "🚁",
       "🚂",
@@ -452182,13 +452176,13 @@
       "🚙",
       "🚚",
       "🚛",
-      "🛥️",
       "🛻",
       "🚐",
       "🏍️",
       "🚲",
       "⛵",
       "🚤",
+      "🛥️",
       "🚢",
       "⛴️",
       "🏖️",
@@ -452207,9 +452201,6 @@
       "⛰️",
       "🛶",
       "🌲",
-      "🌳",
-      "🍂",
-      "🍁",
       "🎣",
       "🐟",
       "🦌",
@@ -452230,8 +452221,6 @@
       "🏫",
       "⛪",
       "🏛️",
-      "🎖️",
-      "🎨",
       "🏭",
       "🏰",
       "🏦",
@@ -452239,10 +452228,7 @@
       "🏪",
       "💊",
       "🛍️",
-      "🥖",
       "🎡",
-      "🚜",
-      "🦕",
       "🚴",
       "🏃",
       "⚽",
@@ -452257,14 +452243,7 @@
       "🚩",
       "🎯"
     ],
-    "favoriteIcons": [
-      "🍽️",
-      "🚲",
-      "🏖️",
-      "⛺",
-      "☕",
-      "🍺"
-    ],
+    "favoriteIcons": [],
     "customWaypointIcons": [],
     "keepScreenAwake": false,
     "ttsProvider": "gemini",
@@ -452313,7 +452292,7 @@
         }
       ],
       "activeId": null,
-      "size": 40,
+      "size": 22,
       "favoriteIds": [
         "lm_mttztlsb2os5y8",
         "lm_migrated",
@@ -452337,7 +452316,6 @@
       "overdueContact": "",
       "medicalNotes": ""
     },
-    "precisionHex": false,
     "regions": [
       {
         "id": "personal",
