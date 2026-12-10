@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-10T00:59:01.735Z",
+  "exportedAt": "2026-12-10T00:59:20.159Z",
   "waypoints": [
     {
       "id": "1785529759516-o1khlp",
@@ -7776,11 +7776,11 @@
       "markerColor": "#ef4444",
       "markerEmoji": "🍽️",
       "photos": [],
-      "folderId": null,
+      "folderId": "1787071867250-ito2ux",
       "region": "personal",
       "review": null,
       "createdAt": 1796864220000,
-      "updatedAt": 1796864325149,
+      "updatedAt": 1796864351843,
       "weather": {
         "tempC": -0.55,
         "icon": "02n",
