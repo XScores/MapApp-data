@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-10T00:40:12.562Z",
+  "exportedAt": "2026-12-10T00:59:01.735Z",
   "waypoints": [
     {
       "id": "1785529759516-o1khlp",
@@ -7762,6 +7762,35 @@
       },
       "links": [],
       "elevation": 59
+    },
+    {
+      "id": "1796864325149-0x69zw",
+      "lat": 45.4477865,
+      "lng": -75.5924072,
+      "name": "Hung Fatt Chinese Food",
+      "notes": "(613) 745-9894  - Closed Tuesday\nHung Fatt Chinese Food, 2108, Montréal Road, Beacon Heights, Gloucester, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1J 6N2, Canada",
+      "url": "",
+      "code": "Laurentians:DogLoach.AphidArum",
+      "isCurrentLocation": false,
+      "markerStyle": "emoji",
+      "markerColor": "#ef4444",
+      "markerEmoji": "🍽️",
+      "photos": [],
+      "folderId": null,
+      "region": "personal",
+      "review": null,
+      "createdAt": 1796864220000,
+      "updatedAt": 1796864325149,
+      "weather": {
+        "tempC": -0.55,
+        "icon": "02n",
+        "description": "few clouds",
+        "sunrise": 1796819428000,
+        "sunset": 1796851155000,
+        "tzOffsetSec": -18000
+      },
+      "links": [],
+      "elevation": 72
     }
   ],
   "rides": [
